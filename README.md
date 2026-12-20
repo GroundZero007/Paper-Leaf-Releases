@@ -28,9 +28,3 @@ If SmartScreen shows "Windows protected your PC", choose **More info → Run any
 Paper Leaf works offline. Nothing is sent anywhere unless you ask: an update check, an extra OCR
 language download, or a question to Miku through the AI service you chose. Settings → Privacy lists
 each of these and lets you switch them off, or turn on Offline mode.
-
-## Included software
-
-Paper Leaf includes Ghostscript (AGPL-3.0, source: https://github.com/ArtifexSoftware/ghostpdl)
-and, in the versions with AI, OCRia-nano-1 (free for personal use). Full licences are in
-Paper Leaf under Settings → About → Third-party notices.
