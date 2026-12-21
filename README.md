@@ -10,12 +10,13 @@ This repository only holds the downloads. Get them from the
 
 | File | What it is | Updates |
 | --- | --- | --- |
-| **PaperLeaf-Setup.exe** | Installs Paper Leaf, with Miku the AI assistant | Automatic |
-| **PaperLeaf-Portable.exe** | Runs without installing, with Miku | Download the new version |
-| **PaperLeaf-Setup-noAI.exe** | Installs Paper Leaf without any AI features | Automatic, to the next no-AI version |
-| **PaperLeaf-Portable-noAI.exe** | Runs without installing, without any AI features | Download the new version |
+| **PaperLeaf-Setup.exe** | Installs Paper Leaf | Automatic |
+| **PaperLeaf-Portable.exe** | Runs without installing | Download the new version |
+| **PaperLeaf-AI-Setup.exe** | Installs Paper Leaf with Miku, the AI assistant | Automatic, to the next version with AI |
+| **PaperLeaf-AI-Portable.exe** | Runs without installing, with Miku | Download the new version |
 
-Windows 10 or 11, 64-bit. The other files on a release (`.yml`, `.blockmap`) are for automatic
+Windows 10 or 11, 64-bit. The Setup versions also show PDF pages and EPUB and CBZ covers as thumbnails in File
+Explorer. The other files on a release (`.yml`, `.blockmap`) are for automatic
 updates; you don't need to download them.
 
 ## First start
