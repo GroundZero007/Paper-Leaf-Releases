@@ -4,7 +4,7 @@ A fast, clean PDF reader and editor for Windows. Read, highlight, annotate, edit
 OCR your documents, in English, Hindi, Marathi, Kannada and more. No account needed.
 
 This repository only holds the downloads. Get them from the
-**[latest release](https://github.com/GroundZero007/Paper-Leaf-Releases/releases/latest)**.
+**[latest release](https://github.com/VinsmokeSomya/Paper-Leaf-Releases/releases/latest)**.
 
 ## Which file?
 
